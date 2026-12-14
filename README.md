@@ -160,6 +160,10 @@ All resources are alphabetically organized and labeled, making it simple to loca
     - Description: a human-assisted cyber reasoning system
     - Type: ![Type: tool](https://img.shields.io/badge/Type-tool-lightgrey)
     - Purpose: ![Purpose: cyber%20reasoning%20system](https://img.shields.io/badge/Purpose-cyber%20reasoning%20system-blue)
+- **[fnprint](https://github.com/1rhino2/fnprint)**
+    - Description: behavioral function fingerprinting - names functions in stripped ELF binaries and patch-diffs vuln vs patched builds by microexecution
+    - Type: ![Type: tool](https://img.shields.io/badge/Type-tool-lightgrey)
+    - Purpose: ![Purpose: function%20matching](https://img.shields.io/badge/Purpose-function%20matching-blue)
 - **[Honggfuzz](https://github.com/google/honggfuzz)**
     - Description: evolutionary, coverage-based fuzzer
     - Type: ![Type: tool](https://img.shields.io/badge/Type-tool-lightgrey)
